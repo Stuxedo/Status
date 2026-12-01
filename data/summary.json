@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1796083515,
+ "updated": 1796083813,
  "name": "Stuxedo Server Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://stuxedo.com/",
    "status": "up",
    "code": 200,
-   "ms": 733,
-   "checked_at": 1796083513,
+   "ms": 444,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1796046011,
     "from": "down",
@@ -33,10 +33,10 @@
     "all": 528
    },
    "totals": {
-    "checks": 5537,
-    "available": 5499,
-    "ms_sum": 2902810,
-    "ms_n": 5499,
+    "checks": 5538,
+    "available": 5500,
+    "ms_sum": 2903254,
+    "ms_n": 5500,
     "first": 1790721281
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://global.media.stuxedo.com/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 442,
-   "checked_at": 1796083513,
+   "ms": 270,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1791556710,
     "from": null,
@@ -69,10 +69,10 @@
     "all": 327
    },
    "totals": {
-    "checks": 5214,
-    "available": 5214,
-    "ms_sum": 1703726,
-    "ms_n": 5214,
+    "checks": 5215,
+    "available": 5215,
+    "ms_sum": 1703996,
+    "ms_n": 5215,
     "first": 1791556710
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://status.stuxedo.com/",
    "status": "up",
    "code": 200,
-   "ms": 356,
-   "checked_at": 1796083513,
+   "ms": 198,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1794006130,
     "from": null,
@@ -105,10 +105,10 @@
     "all": 311
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 1294925,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 1295123,
+    "ms_n": 4168,
     "first": 1794006130
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://status.stuxedo.dev/",
    "status": "up",
    "code": 200,
-   "ms": 822,
-   "checked_at": 1796083513,
+   "ms": 637,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1794061481,
     "from": null,
@@ -134,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 722,
+    "24h": 723,
     "7d": 751,
     "30d": 745,
     "90d": 745,
     "all": 745
    },
    "totals": {
-    "checks": 4147,
-    "available": 4147,
-    "ms_sum": 3089707,
-    "ms_n": 4147,
+    "checks": 4148,
+    "available": 4148,
+    "ms_sum": 3090344,
+    "ms_n": 4148,
     "first": 1794061481
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://dash.stuxedo.com/",
    "status": "up",
    "code": 200,
-   "ms": 1725,
-   "checked_at": 1796083513,
+   "ms": 1512,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1796046011,
     "from": "down",
@@ -170,17 +170,17 @@
     "all": 99.208
    },
    "avg_ms": {
-    "24h": 1592,
+    "24h": 1593,
     "7d": 1605,
     "30d": 1594,
     "90d": 1594,
     "all": 1594
    },
    "totals": {
-    "checks": 4167,
-    "available": 4134,
-    "ms_sum": 6591330,
-    "ms_n": 4134,
+    "checks": 4168,
+    "available": 4135,
+    "ms_sum": 6592842,
+    "ms_n": 4135,
     "first": 1794006130
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://mash.stuxedo.com/",
    "status": "up",
    "code": 200,
-   "ms": 1074,
-   "checked_at": 1796083513,
+   "ms": 883,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1796046011,
     "from": "down",
@@ -206,17 +206,17 @@
     "all": 99.232
    },
    "avg_ms": {
-    "24h": 987,
-    "7d": 1007,
+    "24h": 988,
+    "7d": 1006,
     "30d": 999,
     "90d": 999,
     "all": 999
    },
    "totals": {
-    "checks": 4167,
-    "available": 4135,
-    "ms_sum": 4128932,
-    "ms_n": 4135,
+    "checks": 4168,
+    "available": 4136,
+    "ms_sum": 4129815,
+    "ms_n": 4136,
     "first": 1794006130
    },
    "incident": null
@@ -227,8 +227,8 @@
    "url": "https://builder.stuxedo.com/",
    "status": "up",
    "code": 200,
-   "ms": 853,
-   "checked_at": 1796083513,
+   "ms": 704,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1796046011,
     "from": "down",
@@ -242,17 +242,17 @@
     "all": 99.232
    },
    "avg_ms": {
-    "24h": 775,
+    "24h": 776,
     "7d": 796,
     "30d": 790,
     "90d": 790,
     "all": 790
    },
    "totals": {
-    "checks": 4167,
-    "available": 4135,
-    "ms_sum": 3266314,
-    "ms_n": 4135,
+    "checks": 4168,
+    "available": 4136,
+    "ms_sum": 3267018,
+    "ms_n": 4136,
     "first": 1794006130
    },
    "incident": null
@@ -263,8 +263,8 @@
    "url": "https://support.stuxedo.com/",
    "status": "up",
    "code": 200,
-   "ms": 685,
-   "checked_at": 1796083513,
+   "ms": 454,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1796046011,
     "from": "down",
@@ -285,10 +285,10 @@
     "all": 534
    },
    "totals": {
-    "checks": 4167,
-    "available": 4134,
-    "ms_sum": 2208168,
-    "ms_n": 4134,
+    "checks": 4168,
+    "available": 4135,
+    "ms_sum": 2208622,
+    "ms_n": 4135,
     "first": 1794006130
    },
    "incident": null
@@ -299,8 +299,8 @@
    "url": "https://robo1.servers.uk.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 458,
-   "checked_at": 1796083513,
+   "ms": 279,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1791556710,
     "from": null,
@@ -314,17 +314,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 384,
+    "24h": 383,
     "7d": 387,
     "30d": 393,
     "90d": 402,
     "all": 402
    },
    "totals": {
-    "checks": 5472,
-    "available": 5472,
-    "ms_sum": 2201695,
-    "ms_n": 5472,
+    "checks": 5473,
+    "available": 5473,
+    "ms_sum": 2201974,
+    "ms_n": 5473,
     "first": 1790946101
    },
    "incident": null
@@ -335,8 +335,8 @@
    "url": "https://tiny1.servers.uk.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 492,
-   "checked_at": 1796083513,
+   "ms": 253,
+   "checked_at": 1796083811,
    "last_change": {
     "at": 1792690148,
     "from": "down",
@@ -357,10 +357,10 @@
     "all": 400
    },
    "totals": {
-    "checks": 5472,
-    "available": 5469,
-    "ms_sum": 2185790,
-    "ms_n": 5469,
+    "checks": 5473,
+    "available": 5470,
+    "ms_sum": 2186043,
+    "ms_n": 5470,
     "first": 1790946101
    },
    "incident": null
@@ -371,8 +371,8 @@
    "url": "https://kitt1.servers.ca.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 236,
-   "checked_at": 1796083513,
+   "ms": 130,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795669810,
     "from": "down",
@@ -381,7 +381,7 @@
    "uptime": {
     "24h": 100.0,
     "7d": 91.981,
-    "30d": 96.334,
+    "30d": 96.335,
     "90d": 97.094,
     "all": 97.094
    },
@@ -393,10 +393,10 @@
     "all": 186
    },
    "totals": {
-    "checks": 5472,
-    "available": 5313,
-    "ms_sum": 990748,
-    "ms_n": 5313,
+    "checks": 5473,
+    "available": 5314,
+    "ms_sum": 990878,
+    "ms_n": 5314,
     "first": 1790946101
    },
    "incident": null
@@ -407,8 +407,8 @@
    "url": "https://mixr1.servers.es.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 514,
-   "checked_at": 1796083513,
+   "ms": 338,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795186510,
     "from": "down",
@@ -422,17 +422,17 @@
     "all": 99.981
    },
    "avg_ms": {
-    "24h": 407,
+    "24h": 406,
     "7d": 414,
     "30d": 420,
     "90d": 434,
     "all": 434
    },
    "totals": {
-    "checks": 5472,
-    "available": 5471,
-    "ms_sum": 2376511,
-    "ms_n": 5471,
+    "checks": 5473,
+    "available": 5472,
+    "ms_sum": 2376849,
+    "ms_n": 5472,
     "first": 1790946101
    },
    "incident": null
@@ -443,8 +443,8 @@
    "url": "https://mixr2.servers.fi.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 548,
-   "checked_at": 1796083513,
+   "ms": 366,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1793403607,
     "from": null,
@@ -458,17 +458,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 488,
+    "24h": 487,
     "7d": 479,
     "30d": 484,
     "90d": 484,
     "all": 484
    },
    "totals": {
-    "checks": 4376,
-    "available": 4376,
-    "ms_sum": 2120024,
-    "ms_n": 4376,
+    "checks": 4377,
+    "available": 4377,
+    "ms_sum": 2120390,
+    "ms_n": 4377,
     "first": 1793403607
    },
    "incident": null
@@ -479,8 +479,8 @@
    "url": "https://down1.servers.us.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 276,
-   "checked_at": 1796083513,
+   "ms": 104,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1791556710,
     "from": null,
@@ -494,17 +494,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 168,
+    "24h": 167,
     "7d": 172,
     "30d": 176,
     "90d": 191,
     "all": 191
    },
    "totals": {
-    "checks": 5468,
-    "available": 5468,
-    "ms_sum": 1042789,
-    "ms_n": 5468,
+    "checks": 5469,
+    "available": 5469,
+    "ms_sum": 1042893,
+    "ms_n": 5469,
     "first": 1790947483
    },
    "incident": null
@@ -515,8 +515,8 @@
    "url": "https://soci1.servers.fr.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 511,
-   "checked_at": 1796083513,
+   "ms": 354,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795995313,
     "from": "down",
@@ -530,17 +530,17 @@
     "all": 99.928
    },
    "avg_ms": {
-    "24h": 409,
+    "24h": 408,
     "7d": 429,
     "30d": 429,
     "90d": 429,
     "all": 429
    },
    "totals": {
-    "checks": 4200,
-    "available": 4197,
-    "ms_sum": 1801445,
-    "ms_n": 4197,
+    "checks": 4201,
+    "available": 4198,
+    "ms_sum": 1801799,
+    "ms_n": 4198,
     "first": 1793915799
    },
    "incident": null
@@ -551,15 +551,15 @@
    "url": "https://runn1.servers.de.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 490,
-   "checked_at": 1796083513,
+   "ms": 321,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1796007617,
     "from": "down",
     "to": "up"
    },
    "uptime": {
-    "24h": 97.328,
+    "24h": 97.709,
     "7d": 99.394,
     "30d": 99.689,
     "90d": 99.689,
@@ -573,10 +573,10 @@
     "all": 420
    },
    "totals": {
-    "checks": 3862,
-    "available": 3850,
-    "ms_sum": 1616027,
-    "ms_n": 3850,
+    "checks": 3863,
+    "available": 3851,
+    "ms_sum": 1616348,
+    "ms_n": 3851,
     "first": 1794920712
    },
    "incident": null
@@ -587,8 +587,8 @@
    "url": "https://web1.servers.uk.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 477,
-   "checked_at": 1796083513,
+   "ms": 278,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1796046012,
     "from": "down",
@@ -609,10 +609,10 @@
     "all": 371
    },
    "totals": {
-    "checks": 3862,
-    "available": 3827,
-    "ms_sum": 1419764,
-    "ms_n": 3827,
+    "checks": 3863,
+    "available": 3828,
+    "ms_sum": 1420042,
+    "ms_n": 3828,
     "first": 1794920712
    },
    "incident": null
@@ -623,8 +623,8 @@
    "url": "https://robo1.servers.uk.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 495,
-   "checked_at": 1796083514,
+   "ms": 256,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1791556710,
     "from": null,
@@ -645,10 +645,10 @@
     "all": 378
    },
    "totals": {
-    "checks": 5476,
-    "available": 5476,
-    "ms_sum": 2070477,
-    "ms_n": 5476,
+    "checks": 5477,
+    "available": 5477,
+    "ms_sum": 2070733,
+    "ms_n": 5477,
     "first": 1790944189
    },
    "incident": null
@@ -659,8 +659,8 @@
    "url": "https://tiny1.servers.uk.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 429,
-   "checked_at": 1796083514,
+   "ms": 251,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1792690148,
     "from": "down",
@@ -674,17 +674,17 @@
     "all": 99.945
    },
    "avg_ms": {
-    "24h": 351,
+    "24h": 350,
     "7d": 360,
     "30d": 363,
     "90d": 368,
     "all": 368
    },
    "totals": {
-    "checks": 5476,
-    "available": 5473,
-    "ms_sum": 2011654,
-    "ms_n": 5473,
+    "checks": 5477,
+    "available": 5474,
+    "ms_sum": 2011905,
+    "ms_n": 5474,
     "first": 1790944189
    },
    "incident": null
@@ -695,8 +695,8 @@
    "url": "https://kitt1.servers.ca.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 226,
-   "checked_at": 1796083514,
+   "ms": 119,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795669811,
     "from": "down",
@@ -705,22 +705,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 91.981,
-    "30d": 96.334,
+    "30d": 96.335,
     "90d": 97.096,
     "all": 97.096
    },
    "avg_ms": {
-    "24h": 145,
+    "24h": 144,
     "7d": 147,
     "30d": 150,
     "90d": 155,
     "all": 155
    },
    "totals": {
-    "checks": 5476,
-    "available": 5317,
-    "ms_sum": 825251,
-    "ms_n": 5317,
+    "checks": 5477,
+    "available": 5318,
+    "ms_sum": 825370,
+    "ms_n": 5318,
     "first": 1790944189
    },
    "incident": null
@@ -731,8 +731,8 @@
    "url": "https://mixr1.servers.es.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 467,
-   "checked_at": 1796083514,
+   "ms": 293,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795186511,
     "from": "down",
@@ -746,17 +746,17 @@
     "all": 99.762
    },
    "avg_ms": {
-    "24h": 387,
+    "24h": 386,
     "7d": 394,
     "30d": 398,
     "90d": 405,
     "all": 405
    },
    "totals": {
-    "checks": 5476,
-    "available": 5463,
-    "ms_sum": 2210484,
-    "ms_n": 5463,
+    "checks": 5477,
+    "available": 5464,
+    "ms_sum": 2210777,
+    "ms_n": 5464,
     "first": 1790944189
    },
    "incident": null
@@ -767,8 +767,8 @@
    "url": "https://mixr2.servers.fi.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 556,
-   "checked_at": 1796083514,
+   "ms": 367,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1793403607,
     "from": null,
@@ -782,17 +782,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 464,
+    "24h": 463,
     "7d": 458,
     "30d": 462,
     "90d": 462,
     "all": 462
    },
    "totals": {
-    "checks": 4376,
-    "available": 4376,
-    "ms_sum": 2022080,
-    "ms_n": 4376,
+    "checks": 4377,
+    "available": 4377,
+    "ms_sum": 2022447,
+    "ms_n": 4377,
     "first": 1793403607
    },
    "incident": null
@@ -803,8 +803,8 @@
    "url": "https://down1.servers.us.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 222,
-   "checked_at": 1796083514,
+   "ms": 75,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1791556711,
     "from": null,
@@ -818,17 +818,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 148,
+    "24h": 147,
     "7d": 152,
     "30d": 155,
     "90d": 161,
     "all": 161
    },
    "totals": {
-    "checks": 5468,
-    "available": 5468,
-    "ms_sum": 878696,
-    "ms_n": 5468,
+    "checks": 5469,
+    "available": 5469,
+    "ms_sum": 878771,
+    "ms_n": 5469,
     "first": 1790947483
    },
    "incident": null
@@ -839,8 +839,8 @@
    "url": "https://soci1.servers.fr.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 463,
-   "checked_at": 1796083514,
+   "ms": 303,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795995313,
     "from": "down",
@@ -854,17 +854,17 @@
     "all": 99.904
    },
    "avg_ms": {
-    "24h": 394,
+    "24h": 393,
     "7d": 409,
     "30d": 411,
     "90d": 411,
     "all": 411
    },
    "totals": {
-    "checks": 4200,
-    "available": 4196,
-    "ms_sum": 1722922,
-    "ms_n": 4196,
+    "checks": 4201,
+    "available": 4197,
+    "ms_sum": 1723225,
+    "ms_n": 4197,
     "first": 1793915800
    },
    "incident": null
@@ -875,15 +875,15 @@
    "url": "https://runn1.servers.de.stuxedo.net/certificates-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 479,
-   "checked_at": 1796083514,
+   "ms": 328,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1796007617,
     "from": "down",
     "to": "up"
    },
    "uptime": {
-    "24h": 97.328,
+    "24h": 97.709,
     "7d": 99.394,
     "30d": 99.689,
     "90d": 99.689,
@@ -897,10 +897,10 @@
     "all": 404
    },
    "totals": {
-    "checks": 3862,
-    "available": 3850,
-    "ms_sum": 1556579,
-    "ms_n": 3850,
+    "checks": 3863,
+    "available": 3851,
+    "ms_sum": 1556907,
+    "ms_n": 3851,
     "first": 1794920712
    },
    "incident": null
@@ -911,15 +911,15 @@
    "url": "https://runn1.servers.de.stuxedo.net/runners-ok.txt",
    "status": "up",
    "code": 200,
-   "ms": 480,
-   "checked_at": 1796083514,
+   "ms": 327,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1796007617,
     "from": "down",
     "to": "up"
    },
    "uptime": {
-    "24h": 97.328,
+    "24h": 97.709,
     "7d": 99.394,
     "30d": 99.688,
     "90d": 99.688,
@@ -933,10 +933,10 @@
     "all": 403
    },
    "totals": {
-    "checks": 3857,
-    "available": 3845,
-    "ms_sum": 1548787,
-    "ms_n": 3845,
+    "checks": 3858,
+    "available": 3846,
+    "ms_sum": 1549114,
+    "ms_n": 3846,
     "first": 1794923713
    },
    "incident": null
@@ -947,8 +947,8 @@
    "url": "https://uk.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 327,
-   "checked_at": 1796083514,
+   "ms": 236,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -969,10 +969,10 @@
     "all": 237
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 986582,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 986818,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -983,8 +983,8 @@
    "url": "https://ca.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 292,
-   "checked_at": 1796083514,
+   "ms": 139,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795669811,
     "from": "down",
@@ -993,22 +993,22 @@
    "uptime": {
     "24h": 100.0,
     "7d": 91.981,
-    "30d": 96.184,
-    "90d": 96.184,
-    "all": 96.184
+    "30d": 96.185,
+    "90d": 96.185,
+    "all": 96.185
    },
    "avg_ms": {
-    "24h": 224,
+    "24h": 223,
     "7d": 209,
     "30d": 237,
     "90d": 237,
     "all": 237
    },
    "totals": {
-    "checks": 4167,
-    "available": 4008,
-    "ms_sum": 948462,
-    "ms_n": 4008,
+    "checks": 4168,
+    "available": 4009,
+    "ms_sum": 948601,
+    "ms_n": 4009,
     "first": 1794006131
    },
    "incident": null
@@ -1019,8 +1019,8 @@
    "url": "https://es.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 551,
-   "checked_at": 1796083514,
+   "ms": 418,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795186511,
     "from": "down",
@@ -1034,17 +1034,17 @@
     "all": 99.976
    },
    "avg_ms": {
-    "24h": 464,
+    "24h": 463,
     "7d": 457,
     "30d": 476,
     "90d": 476,
     "all": 476
    },
    "totals": {
-    "checks": 4167,
-    "available": 4166,
-    "ms_sum": 1981602,
-    "ms_n": 4166,
+    "checks": 4168,
+    "available": 4167,
+    "ms_sum": 1982020,
+    "ms_n": 4167,
     "first": 1794006131
    },
    "incident": null
@@ -1055,8 +1055,8 @@
    "url": "https://fi.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 653,
-   "checked_at": 1796083514,
+   "ms": 499,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795306812,
     "from": "degraded",
@@ -1077,10 +1077,10 @@
     "all": 559
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 2330306,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 2330805,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1091,8 +1091,8 @@
    "url": "https://us.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 285,
-   "checked_at": 1796083514,
+   "ms": 205,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1106,17 +1106,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 223,
+    "24h": 222,
     "7d": 209,
     "30d": 229,
     "90d": 229,
     "all": 229
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 953731,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 953936,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1127,8 +1127,8 @@
    "url": "https://fr.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 625,
-   "checked_at": 1796083514,
+   "ms": 364,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1795995314,
     "from": "down",
@@ -1142,17 +1142,17 @@
     "all": 99.928
    },
    "avg_ms": {
-    "24h": 493,
+    "24h": 492,
     "7d": 489,
     "30d": 497,
     "90d": 497,
     "all": 497
    },
    "totals": {
-    "checks": 4167,
-    "available": 4164,
-    "ms_sum": 2070502,
-    "ms_n": 4164,
+    "checks": 4168,
+    "available": 4165,
+    "ms_sum": 2070866,
+    "ms_n": 4165,
     "first": 1794006131
    },
    "incident": null
@@ -1163,15 +1163,15 @@
    "url": "https://de.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 577,
-   "checked_at": 1796083514,
+   "ms": 423,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1796007617,
     "from": "down",
     "to": "up"
    },
    "uptime": {
-    "24h": 97.328,
+    "24h": 97.709,
     "7d": 99.394,
     "30d": 99.689,
     "90d": 99.689,
@@ -1179,16 +1179,16 @@
    },
    "avg_ms": {
     "24h": 475,
-    "7d": 464,
+    "7d": 463,
     "30d": 480,
     "90d": 480,
     "all": 480
    },
    "totals": {
-    "checks": 3862,
-    "available": 3850,
-    "ms_sum": 1849272,
-    "ms_n": 3850,
+    "checks": 3863,
+    "available": 3851,
+    "ms_sum": 1849695,
+    "ms_n": 3851,
     "first": 1794920713
    },
    "incident": null
@@ -1199,8 +1199,8 @@
    "url": "https://regionpage.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 110,
-   "checked_at": 1796083514,
+   "ms": 74,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1221,10 +1221,10 @@
     "all": 140
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 583830,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 583904,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1235,8 +1235,8 @@
    "url": "https://instancepage.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 135,
-   "checked_at": 1796083515,
+   "ms": 240,
+   "checked_at": 1796083812,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1257,10 +1257,10 @@
     "all": 150
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 625253,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 625493,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1271,8 +1271,8 @@
    "url": "https://soonpage.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 141,
-   "checked_at": 1796083515,
+   "ms": 86,
+   "checked_at": 1796083813,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1293,10 +1293,10 @@
     "all": 144
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 600428,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 600514,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1307,8 +1307,8 @@
    "url": "https://maintenancepage.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 146,
-   "checked_at": 1796083515,
+   "ms": 78,
+   "checked_at": 1796083813,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1322,17 +1322,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 146,
+    "24h": 145,
     "7d": 140,
     "30d": 141,
     "90d": 141,
     "all": 141
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 586580,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 586658,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1343,8 +1343,8 @@
    "url": "https://regionpage-v1.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 119,
-   "checked_at": 1796083515,
+   "ms": 77,
+   "checked_at": 1796083813,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1365,10 +1365,10 @@
     "all": 138
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 573740,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 573817,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1379,8 +1379,8 @@
    "url": "https://instancepage-v1.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 114,
-   "checked_at": 1796083515,
+   "ms": 82,
+   "checked_at": 1796083813,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1401,10 +1401,10 @@
     "all": 139
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 578345,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 578427,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1415,8 +1415,8 @@
    "url": "https://soonpage-v1.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 139,
-   "checked_at": 1796083515,
+   "ms": 97,
+   "checked_at": 1796083813,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1437,10 +1437,10 @@
     "all": 135
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 563643,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 563740,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1451,8 +1451,8 @@
    "url": "https://maintenancepage-v1.stuxedo.net/",
    "status": "up",
    "code": 200,
-   "ms": 222,
-   "checked_at": 1796083515,
+   "ms": 73,
+   "checked_at": 1796083813,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1473,10 +1473,10 @@
     "all": 137
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 572894,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 572967,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
@@ -1487,8 +1487,8 @@
    "url": "https://stuxedo.github.io/",
    "status": "up",
    "code": 200,
-   "ms": 113,
-   "checked_at": 1796083515,
+   "ms": 66,
+   "checked_at": 1796083813,
    "last_change": {
     "at": 1794006131,
     "from": null,
@@ -1503,16 +1503,16 @@
    },
    "avg_ms": {
     "24h": 91,
-    "7d": 98,
+    "7d": 97,
     "30d": 97,
     "90d": 97,
     "all": 97
    },
    "totals": {
-    "checks": 4167,
-    "available": 4167,
-    "ms_sum": 402464,
-    "ms_n": 4167,
+    "checks": 4168,
+    "available": 4168,
+    "ms_sum": 402530,
+    "ms_n": 4168,
     "first": 1794006131
    },
    "incident": null
