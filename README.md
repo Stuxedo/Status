@@ -25,11 +25,11 @@ table fills in after the workflow's first check.
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
 | Stuxedo | [Stuxedo](https://stuxedo.com/) | Up | 98.62% | 98.98% | 99.09% | 555 ms |
 | Stuxedo | [Stuxedo Media CDN](https://global.media.stuxedo.com/icon.png) | Up | 100.00% | 100.00% | 100.00% | 345 ms |
-| Stuxedo | [Stuxedo Status](https://status.stuxedo.com/) | Up | 100.00% | 100.00% | 100.00% | 352 ms |
-| Stuxedo | [Stuxedo Web Status](https://status.stuxedo.dev/) | **Down** | 96.55% | 99.49% | 99.81% | 771 ms |
+| Stuxedo | [Stuxedo Status](https://status.stuxedo.com/) | Up | 100.00% | 100.00% | 100.00% | 351 ms |
+| Stuxedo | [Stuxedo Web Status](https://status.stuxedo.dev/) | **Down** | 96.20% | 99.44% | 99.79% | 770 ms |
 | Stuxedo | [Stuxedo Control Panel](https://dash.stuxedo.com/) | Up | 98.62% | 99.03% | 99.08% | 1704 ms |
 | Stuxedo | [Stuxedo Webmail](https://mash.stuxedo.com/) | Up | 98.62% | 99.03% | 99.10% | 1071 ms |
-| Stuxedo | [Stuxedo Website Builder](https://builder.stuxedo.com/) | Up | 98.62% | 98.88% | 99.04% | 928 ms |
+| Stuxedo | [Stuxedo Website Builder](https://builder.stuxedo.com/) | Up | 98.62% | 98.88% | 99.04% | 927 ms |
 | Stuxedo | [Stuxedo Support](https://support.stuxedo.com/) | Up | 98.62% | 98.98% | 99.08% | 548 ms |
 | Servers | [robo1](https://robo1.servers.uk.stuxedo.net/) | Up | 100.00% | 100.00% | 100.00% | 396 ms |
 | Servers | [tiny1](https://tiny1.servers.uk.stuxedo.net/) | Up | 100.00% | 100.00% | 100.00% | 388 ms |
